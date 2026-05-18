@@ -5,7 +5,7 @@ def scan_target(ip, ports):
     """Simulate scanning a list of ports on a target IP address."""
     print(f"\n[*] Scanning {ip}")
     print(f"[*] Checking {len(ports)} ports...\n")
-    results = {}
+    results = []
 
     for port in ports:
         # In a real scanner, you'd try to connect here
